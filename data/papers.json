@@ -1,5 +1,32 @@
 [
   {
+    "specialty": "순환기학",
+    "headline": "대서양을 사이에 둔 지질 치료의 동상이몽: 2025 유럽 vs 2026 미국 가이드라인 대해부",
+    "one_line_takeaway": "'더 낮게, 더 빠르게'라는 대원칙은 일치하지만, 유럽의 단계별 목표치 도달 전략과 미국의 유연한 개별화 치료가 임상 현장의 지형을 바꾸고 있습니다.",
+    "clinical_context": "진료실에서 심근경색을 겪은 환자들은 '콜레스테롤 수치가 이미 정상 범위인데 왜 독한 약을 계속 늘리느냐'고 자주 묻습니다. 과거에는 스타틴(Statin) 단독 투여 후 일정 비율 감소를 확인하는 것으로 충분하다고 여겼지만, 여전히 상당수 환자에게서 잔여 심혈관 위험(Residual cardiovascular risk)이 남는 한계가 있었습니다. 최근 에제티미브(Ezetimibe)나 PCSK9 억제제 같은 강력한 비스타틴 제제들이 등장하면서, 지질 관리는 스타틴 도입 이후 가장 급격한 패러다임 전환기를 맞이하고 있습니다. 이에 따라 유럽심장학회(ESC/EAS)와 미국심장학회(ACC/AHA)가 각각 발표한 최신 지침은 전 세계 심장내과와 내분비내과 의사들의 처방 패턴을 새롭게 정의하고 있습니다.",
+    "mechanism": "죽상경화성 심혈관질환(Atherosclerotic cardiovascular disease, ASCVD)의 핵심 병태생리는 순환 혈액 내 아포지단백 B(Apolipoprotein B, ApoB) 함유 지질 입자, 특히 저밀도 지단백 콜레스테롤(LDL-C)이 혈관 내피세포 하층에 침착되며 만성 염증 반응을 유발하는 데 있습니다. 혈관벽이 LDL-C에 노출된 누적 기간과 농도에 비례해 플라크(Plaque)가 형성되고 불안정해지므로, '낮출수록 좋고(Lower is better)', '조기에 강력히 개입할수록(Strike early and strong)' 혈관벽 보호 효과가 극대화됩니다. 스타틴이 간 내 HMG-CoA 환원효소를 억제해 LDL 수용체를 상향 조절한다면, 비스타틴 약제들은 소장 내 콜레스테롤 흡수를 차단하거나(Ezetimibe) LDL 수용체 분해를 막아(PCSK9 억제제) 상호보완적으로 혈중 콜레스테롤 청소율을 비약적으로 끌어올립니다.",
+    "key_findings": [
+      "2025 유럽(ESC/EAS) 포커스 업데이트와 2026 미국(ACC/AHA) 이상지질혈증 가이드라인의 핵심 변경 사항 및 권고안을 1:1로 직접 비교 분석함",
+      "양측 모두 초고위험군에서 더 강력하고 조기인 LDL-C 강하를 천명했으나, 유럽은 위험군별 명확한 단계적 수치 목표(Target-driven)를 고수하고 미국은 새로운 심혈관 위험 계산기와 개별화된 비스타틴 병용 유연성을 강조함",
+      "스타틴 최대 용량 고집보다는 초기부터 에제티미브나 PCSK9 표적 치료제를 조기 병용하는 다약제 요법(Combination therapy)이 글로벌 표준 치료 전략으로 확립됨"
+    ],
+    "clinical_pearl": "환자에게 '고지혈증약은 단순히 검사 수치를 맞추는 약이 아니라, 혈관에 기름때가 쌓인 시간을 되돌려 혈관벽을 안정화하는 항염증·보호막 치료'라고 설명해야 복약 순응도를 높일 수 있습니다. 특히 심근경색이나 뇌졸중을 앓았던 초고위험군 환자라면 고강도 스타틴 투약 후 재평가를 기다리기보다, 진단 초기부터 비스타틴 제제와의 조기 병용을 적극적으로 고려해 LDL-C를 목표치(예: 55 mg/dL 미만)로 신속하게 도달시키는 전략이 권장됩니다.",
+    "key_terms": [
+      {
+        "term": "죽상경화성 심혈관질환 (Atherosclerotic cardiovascular disease, ASCVD)",
+        "desc": "관상동맥, 뇌동맥, 말초동맥 등에 지질 플라크가 축적되어 혈류 장애를 일으키는 질환군을 통칭합니다. 지질 강하 치료의 강도와 목표 수치를 결정하는 가장 핵심적인 임상적 분류 기준입니다."
+      },
+      {
+        "term": "비스타틴 요법 (Nonstatin therapy)",
+        "desc": "에제티미브, PCSK9 억제제(단클론항체, siRNA 등)와 같이 스타틴 이외의 기전으로 LDL-C를 낮추는 약물 치료를 말합니다. 스타틴 불내성이 있거나 단독 요법으로 목표치에 도달하지 못하는 고위험군 환자에서 심혈관 사건을 추가로 예방하기 위한 필수 병용 카드로 자리 잡았습니다."
+      }
+    ],
+    "pmid": "42932934",
+    "original_title": "Bridging the Atlantic: converging paths, diverging approaches: a comparative review of the 2025 European Society of Cardiology/European Atherosclerosis Society focused update and the 2026 American College of Cardiology/American Heart Association guideline on dyslipidaemia management.",
+    "journal": "Current opinion in lipidology",
+    "date": "2026-11-28"
+  },
+  {
     "specialty": "내분비학",
     "headline": "혈당 숫자만 낮추던 시대의 종언: 당뇨병 진단 첫날부터 '심장과 신장'을 먼저 지켜라",
     "one_line_takeaway": "2026 ADA-EASD 합의안은 당뇨병 치료 패러다임을 단순 혈당 강하에서 진단 초기 SGLT2 억제제 및 GLP-1 제제를 통한 조기 다장기 보호로 완전히 전환했습니다.",
